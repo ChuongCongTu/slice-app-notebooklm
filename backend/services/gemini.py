@@ -1,0 +1,100 @@
+# backend/services/gemini.py
+import json
+import google.generativeai as genai
+from backend.config import settings
+
+genai.configure(api_key=settings.gemini_api_key)
+
+def _load_skill_script() -> str:
+    with open(settings.skill_script_path, "r", encoding="utf-8") as f:
+        return f.read()
+
+def _get_model(json_mode: bool = True):
+    config = {"response_mime_type": "application/json"} if json_mode else {}
+    return genai.GenerativeModel(
+        "gemini-2.0-flash",
+        system_instruction=_load_skill_script(),
+        generation_config=config,
+    )
+
+async def generate_research_brief(topic: str, audience: str) -> dict:
+    """
+    Returns dict with keys: context_pain, solution, data_evidence, call_to_action
+    """
+    model = _get_model(json_mode=True)
+    prompt = f"""Chủ đề: {topic}
+Đối tượng người nghe: {audience or "người làm chuyên môn trong lĩnh vực"}
+
+Chạy Bước 1 (Research Brief). Trả về JSON với cấu trúc:
+{{
+  "context_pain": "...",
+  "solution": "...",
+  "data_evidence": "...",
+  "call_to_action": "..."
+}}
+Mỗi phần phải đầy đủ, chuyên sâu, đúng hướng dẫn trong skill."""
+
+    response = model.generate_content(prompt)
+    return json.loads(response.text)
+
+
+async def generate_script_and_metadata(
+    topic: str,
+    audience: str,
+    research_brief: dict
+) -> dict:
+    """
+    Returns dict:
+    {
+      "title": str,
+      "caption": str,
+      "hashtags": [str],
+      "hook_text": str,
+      "slides": [
+        {
+          "slide_number": int,
+          "slide_title": str,
+          "slide_bullets": [str],
+          "visual_prompt": str
+        }
+      ]
+    }
+    """
+    model = _get_model(json_mode=True)
+
+    brief_text = f"""Bối cảnh & Nỗi đau: {research_brief['context_pain']}
+
+Giải pháp & Tư duy mới: {research_brief['solution']}
+
+Dữ liệu & Bằng chứng: {research_brief['data_evidence']}
+
+Hành động: {research_brief['call_to_action']}"""
+
+    prompt = f"""Chủ đề: {topic}
+Đối tượng: {audience or "người làm chuyên môn trong lĩnh vực"}
+
+Đây là Research Brief đã được duyệt:
+{brief_text}
+
+Chạy Bước 2 (Slide Architect). Đồng thời tạo TikTok metadata.
+
+Trả về JSON với cấu trúc:
+{{
+  "title": "tiêu đề bài TikTok (hooky, dưới 60 ký tự)",
+  "caption": "caption TikTok (150-300 ký tự, hấp dẫn)",
+  "hashtags": ["#Tag1", "#Tag2", "#Tag3", "#Tag4", "#Tag5"],
+  "hook_text": "câu hook 3 giây đầu video (dưới 15 chữ, gây tò mò mạnh)",
+  "slides": [
+    {{
+      "slide_number": 1,
+      "slide_title": "TIÊU ĐỀ TỐI ĐA 7 CHỮ",
+      "slide_bullets": ["bullet ≤15 chữ dùng power verb", "bullet 2", "bullet 3"],
+      "visual_prompt": "Mô tả chi tiết ảnh: phong cách + thành phần + màu sắc + tỉ lệ 16:9"
+    }}
+  ]
+}}
+
+Tạo đúng số slide theo độ phức tạp (7-9 slide). Tuân thủ tất cả quy tắc trong skill."""
+
+    response = model.generate_content(prompt)
+    return json.loads(response.text)
