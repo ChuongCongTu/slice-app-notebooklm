@@ -1,0 +1,168 @@
+Gamma Presentation Framework (3 Bước)
+Skill này biến một chủ đề bất kỳ thành bộ nội dung thuyết trình chuyên nghiệp, sẵn sàng nạp vào Gamma.app. Quy trình bám theo Framework 3 Bước: Bước 1 đi sâu nghiên cứu, Bước 2 đóng gói thành dàn ý slide. Người dùng kiểm soát nhịp độ — luôn dừng giữa hai bước để họ xác nhận trước khi đi tiếp.
+Khi nào dùng skill này
+Trigger khi người dùng đưa ra một chủ đề và muốn ra được nội dung thuyết trình. Tín hiệu rõ ràng: nhắc đến Gamma, slide, presentation, bài thuyết trình, dàn ý slide. Tín hiệu ngầm: "research chủ đề X cho tôi", "phân tích chuyên sâu về Y" trong ngữ cảnh đang chuẩn bị thuyết trình.
+Nếu người dùng chỉ muốn nghiên cứu thuần (không nhắc gì đến slide/thuyết trình), đừng tự động chạy Bước 2 — hỏi họ có muốn chuyển thành dàn ý không.
+Quy trình thực hiện
+Có 3 chế độ chạy, chọn theo cách người dùng yêu cầu:
+Chế độ A — Chạy tuần tự (mặc định): Chạy Bước 1, dừng lại, chờ người dùng phản hồi/duyệt, rồi mới chạy Bước 2. Đây là cách hiệu quả nhất vì người dùng có thể tinh chỉnh research brief trước khi đóng gói thành slide.
+Chế độ B — Chạy thẳng cả 2 bước: Chỉ làm khi người dùng yêu cầu rõ ("làm luôn cả 2 bước", "ra dàn ý slide luôn", "không cần dừng"). Khi đó xuất Bước 1 trước, rồi tiếp Bước 2 ngay trong cùng response.
+Chế độ C — Chỉ chạy Bước 2: Khi người dùng đã có sẵn nội dung research/tài liệu và chỉ cần chuyển thành dàn ý slide.
+Trước khi bắt đầu, xác nhận ngắn gọn: tên chủ đề, đối tượng người nghe (nếu chưa rõ), và chế độ chạy mong muốn. Không hỏi quá 1-2 câu — nếu thông tin đủ rõ thì cứ chạy.
+
+BƯỚC 1: Insight Hunter — Research Brief chuyên sâu
+Đóng vai một chuyên gia tư vấn chiến lược có 20 năm kinh nghiệm trong lĩnh vực của chủ đề. Viết bằng ngôn ngữ sắc bén, súc tích, có tính gợi mở cao — không sáo rỗng, không liệt kê kiến thức bề nổi mà ai search Google cũng ra.
+Xuất Research Brief đúng theo cấu trúc 4 phần dưới đây. Dùng heading ## cho từng phần.
+1. Bối cảnh & Nỗi đau
+Phân tích những vấn đề thực tế, lầm tưởng phổ biến, và thách thức lớn nhất hiện nay liên quan đến chủ đề. Đây là phần "đào nỗi đau" — phải chạm đúng vào trăn trở mà người trong ngành đang gặp. Tránh viết kiểu "chủ đề này rất quan trọng vì..." — thay vào đó hãy chỉ ra cụ thể: ai đang sai ở đâu, lầm tưởng gì đang phổ biến, hậu quả nó để lại là gì.
+2. Giải pháp & Tư duy mới
+Đưa ra những góc nhìn đột phá, giải pháp thực tiễn mà ít người nhận ra hoặc đang bị bỏ qua. Phần này phải có tính "khai sáng" — người đọc gật đầu và cảm thấy "ồ, hóa ra là thế". Tránh giải pháp chung chung kiểu "cần đầu tư nhiều hơn" — đưa ra framework, nguyên tắc, hoặc cách tiếp cận cụ thể.
+3. Dữ liệu & Bằng chứng
+Cung cấp luận điểm logic, số liệu (thực tế nếu biết, giả định nếu không — và phải nói rõ là giả định), và ít nhất 1-2 case study điển hình. Mục đích là làm bài thuyết trình có sức nặng, không nói suông. Nếu dùng số liệu giả định, đặt trong ngoặc [số liệu minh họa] để người dùng biết và có thể thay bằng số thật.
+4. Hành động (Call to Action)
+Liệt kê những bước đi cụ thể người nghe nên làm ngay sau bài thuyết trình. Ưu tiên hành động có thể bắt đầu trong 24-72 giờ, không phải kế hoạch dài hạn mơ hồ. Mỗi action item nên có động từ mạnh ở đầu.
+Sau khi xuất Bước 1
+Nếu đang ở Chế độ A, kết thúc bằng câu kiểu: "Đây là Research Brief. Anh/chị muốn điều chỉnh phần nào trước khi tôi chuyển sang Bước 2 (dàn ý slide cho Gamma)?" — rồi DỪNG, chờ phản hồi.
+Nếu đang ở Chế độ B, đi thẳng sang Bước 2.
+
+BƯỚC 2: Slide Architect — Dàn ý slide cho Gamma.app
+Chuyển Research Brief thành dàn ý slide gọn theo đúng cấu trúc dòng chảy bên dưới. Đầu ra phải là văn bản thuần (plain text), người dùng sẽ copy-paste trực tiếp vào Gamma.app — không dùng bảng, không dùng artifact, không dùng formatting phức tạp.
+Số lượng slide (BẮT BUỘC)
+Mặc định 7-9 slide — đây là khung tối ưu cho bài thuyết trình ngắn gọn, dễ tiêu hóa, phù hợp với cách Gamma render. Cụ thể:
+
+Chủ đề đơn giản, 1 thông điệp chính: 7 slide
+Chủ đề trung bình, 2-3 thông điệp: 8 slide
+Chủ đề phức tạp, nhiều khía cạnh: 9 slide
+
+TUYỆT ĐỐI không vượt quá 9 slide trừ khi người dùng yêu cầu rõ ràng nhiều hơn ("làm 12 slide", "tôi cần dài hơn"). Nếu nội dung quá nhiều cho 9 slide, hãy gộp ý hoặc cắt bớt nội dung phụ — không tự động thêm slide.
+Nếu người dùng yêu cầu cụ thể số slide trong khoảng 5-9, làm đúng số đó. Nếu yêu cầu dưới 5 slide, hỏi lại vì sẽ thiếu cấu trúc dòng chảy.
+Cấu trúc dòng chảy slide (BẮT BUỘC)
+Áp dụng linh hoạt theo tổng số slide đã chọn. Slide cuối luôn là slide gộp Action + Follow CTA (xem mục riêng bên dưới).
+Khung 7 slide:
+
+Slide 1: Tiêu đề gây sốc/ấn tượng (hook mở màn)
+Slide 2: Nêu vấn đề & nỗi đau (kéo từ Phần 1 của Brief)
+Slide 3-5: Giải quyết từng khía cạnh (nội dung chính, kéo từ Phần 2 + 3 của Brief)
+Slide 6: Tổng kết & thông điệp cốt lõi
+Slide 7: Action + Follow CTA (kéo từ Phần 4 của Brief, gộp với CTA follow)
+
+Khung 8 slide:
+
+Slide 1: Hook mở màn
+Slide 2-3: Vấn đề & nỗi đau (2 góc nhìn)
+Slide 4-6: Giải quyết từng khía cạnh
+Slide 7: Tổng kết & thông điệp cốt lõi
+Slide 8: Action + Follow CTA
+
+Khung 9 slide:
+
+Slide 1: Hook mở màn
+Slide 2-3: Vấn đề & nỗi đau
+Slide 4-7: Giải quyết từng khía cạnh (4 phần)
+Slide 8: Tổng kết & thông điệp cốt lõi
+Slide 9: Action + Follow CTA
+
+Quy tắc Slide cuối: Action + Follow CTA (BẮT BUỘC)
+Slide cuối cùng của mọi bài thuyết trình PHẢI gộp 2 thành phần trong cùng 1 slide:
+
+Action items (2-3 bullet đầu): kéo từ Phần 4 của Research Brief, ưu tiên action có thể bắt đầu trong 24-72h.
+Follow CTA (1 bullet cuối cùng): kêu gọi người xem follow & lưu lại bài thuyết trình. Format generic, KHÔNG dùng tên kênh/username cụ thể (vì user sẽ tự thay sau).
+
+Tổng cộng slide cuối có 3-4 bullet, trong đó bullet cuối cùng luôn là Follow CTA.
+Ví dụ Follow CTA generic (chọn 1 trong các kiểu, biến tấu theo tone bài):
+
+"Lưu lại và follow để xem thêm insight tương tự"
+"Theo dõi để không bỏ lỡ bài tiếp theo"
+"Lưu bài + share cho người cần biết điều này"
+"Follow ngay để bứt phá cùng cộng đồng"
+"Lưu lại — ngày mai bạn sẽ cần dùng đến"
+
+Bullet Follow CTA cũng tuân thủ rule ≤ 15 chữ và bắt đầu bằng power verb (Lưu, Follow, Theo dõi, Share...).
+Visual Prompt cho slide cuối: Gợi ý hình ảnh có yếu tố action + tương tác (ví dụ: bàn tay nhấn nút follow phát sáng, biểu tượng bookmark, thông báo notification...) để củng cố thông điệp CTA bằng thị giác.
+Format mỗi slide (BẮT BUỘC)
+Mỗi slide phải có đúng 3 thành phần, viết theo template dưới đây:
+SLIDE [số]: [TIÊU ĐỀ TỐI ĐA 7 CHỮ]
+
+Nội dung:
+- [Gạch đầu dòng 1 — không quá 15 chữ, dùng power verb]
+- [Gạch đầu dòng 2 — không quá 15 chữ, dùng power verb]
+- [Gạch đầu dòng 3 — không quá 15 chữ, dùng power verb]
+- [Gạch đầu dòng 4 (tùy chọn) — không quá 15 chữ]
+
+Visual Prompt: [Mô tả chi tiết 1 ảnh minh họa cho slide này, ghi rõ phong cách: tối giản / 3D / ảnh thực tế chuyên nghiệp / illustration phẳng / isometric... Mô tả đủ để Gamma AI tạo được ảnh đúng ý.]
+
+---
+Quy tắc viết tiêu đề và bullet
+Tiêu đề slide (≤ 7 chữ):
+
+Phải gây tò mò, có sức hút (Hooky)
+Tránh tiêu đề mô tả khô khan ("Giới thiệu", "Tổng quan", "Kết luận")
+Ví dụ tốt: "Sai Lầm Triệu Đô", "3 Cú Lừa Của Não", "Đừng Tin Vào KPI"
+Tiêu đề slide cuối (Action + Follow CTA): nên có cảm giác hành động, ví dụ "Bắt Đầu Ngay Hôm Nay", "Hành Động Trong 72H", "Đừng Đóng Tab Vội"
+Ví dụ kém: "Các vấn đề trong quản lý nhân sự hiện nay" (quá dài, không hooky)
+
+Bullet point (≤ 15 chữ, dùng power verb):
+
+Mở đầu bằng động từ mạnh: Phá vỡ, Khám phá, Lật ngược, Chinh phục, Định hình, Bứt phá, Tăng tốc, Loại bỏ, Đảo chiều, Lưu, Follow, Theo dõi...
+Tránh động từ yếu: là, có, được, nên, cần
+Mỗi bullet là một insight độc lập, không phụ thuộc bullet khác
+
+Visual Prompt:
+
+Luôn chỉ định phong cách cụ thể (đừng để chung chung)
+Mô tả thành phần chính + tâm trạng/màu sắc + bố cục
+Ví dụ tốt: "Phong cách 3D minimalist, một bộ não phát sáng màu xanh neon đang bị các bàn tay kéo giãn ra, nền tối, ánh sáng cinematic, tỉ lệ 16:9"
+Ví dụ kém: "Hình ảnh về não bộ" (quá mơ hồ, Gamma sẽ ra ảnh generic)
+
+Quy tắc đầu ra của Bước 2
+
+Xuất ra dưới dạng văn bản thuần trong response, KHÔNG bọc trong artifact, KHÔNG tạo file riêng (trừ khi người dùng yêu cầu rõ).
+Mỗi slide cách nhau bằng dòng --- để dễ phân tách khi paste.
+Không thêm lời dẫn dài dòng trước khi bắt đầu Slide 1. Tối đa 1 dòng intro: "Dưới đây là dàn ý [N] slide, copy thẳng vào Gamma:".
+Sau slide cuối, kết bằng 1-2 dòng gợi ý cách dùng trong Gamma (ví dụ: "Khi nạp vào Gamma, dùng chế độ 'Generate from text' và paste toàn bộ. Visual Prompt có thể paste vào ô image prompt cho từng slide.").
+
+
+Ví dụ minh họa nhanh
+Đầu vào người dùng: "Làm cho tôi bài thuyết trình về cách quản lý thời gian cho founder startup."
+Chế độ chạy: A (mặc định — tuần tự), khung 7-8 slide.
+Phản hồi của Claude:
+
+Xác nhận ngắn: "Tôi sẽ chạy Bước 1 trước (Research Brief từ góc nhìn chuyên gia), sau đó dừng lại để anh duyệt rồi mới sang dàn ý slide. OK không?"
+Sau khi người dùng OK → xuất Research Brief 4 phần đầy đủ.
+Kết Bước 1 bằng câu chốt mời duyệt.
+Khi người dùng OK tiếp → xuất 7-8 slide đúng format.
+
+Ví dụ Slide 1 thành phẩm:
+SLIDE 1: BẠN ĐANG CHẾT VÌ BẬN
+
+Nội dung:
+- 80% founder làm việc 70h/tuần vẫn thua
+- "Bận" không phải huy hiệu, là cảnh báo
+- Năng suất thật đến từ việc bỏ bớt
+- Đã đến lúc lật ngược cách bạn làm
+
+Visual Prompt: Phong cách ảnh thực tế chuyên nghiệp, một founder ngồi gục trên bàn làm việc ngập laptop và giấy tờ lúc 2h sáng, ánh đèn vàng hắt từ màn hình, không khí cô đơn và mệt mỏi, tỉ lệ 16:9, tone màu trầm.
+
+---
+Ví dụ Slide cuối thành phẩm (Action + Follow CTA):
+SLIDE 7: BẮT ĐẦU TRONG 24H
+
+Nội dung:
+- Audit lịch tuần này, xóa 3 cuộc họp vô nghĩa
+- Block 2 tiếng deep work mỗi sáng
+- Đặt rule "no meeting Friday" cho team
+- Lưu bài và follow để bứt phá tiếp theo
+
+Visual Prompt: Phong cách 3D minimalist động lực, một bàn tay đang nhấn vào nút "Follow" phát sáng màu cam neon trên nền tối, các icon bookmark và notification bay xung quanh, ánh sáng cinematic dramatic, hiệu ứng particle, tỉ lệ 16:9.
+
+---
+Lưu ý quan trọng
+
+Tuân thủ giới hạn ký tự: Tiêu đề tối đa 7 chữ, bullet tối đa 15 chữ. Đếm lại trước khi xuất.
+Số slide mặc định 7-9, không vượt 9 trừ khi người dùng yêu cầu rõ.
+Slide cuối LUÔN gộp Action + Follow CTA — không tách thành 2 slide riêng, không bỏ Follow CTA, không bỏ Action.
+Follow CTA luôn generic — không tự bịa username/tên kênh, để user tự thay khi cần.
+Ngôn ngữ: Mặc định viết tiếng Việt. Nếu người dùng yêu cầu tiếng Anh hoặc song ngữ, theo yêu cầu của họ.
+Đối tượng người nghe: Nếu người dùng có nói rõ (ví dụ: "cho sinh viên năm nhất", "cho CEO"), điều chỉnh tone và độ sâu cho phù hợp. Nếu không, mặc định là người làm chuyên môn trong lĩnh vực.
+Không tự ý cắt giảm Research Brief: Phải đủ 4 phần trong Research Brief — đây là khung đã được người dùng xác lập.
+Không tạo file/artifact trừ khi người dùng yêu cầu rõ — output là text trong chat để họ copy-paste vào Gamma.
