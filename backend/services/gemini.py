@@ -1,13 +1,16 @@
 # backend/services/gemini.py
 import json
+import asyncio
 import google.generativeai as genai
 from backend.config import settings
 
 genai.configure(api_key=settings.gemini_api_key)
 
+
 def _load_skill_script() -> str:
     with open(settings.skill_script_path, "r", encoding="utf-8") as f:
         return f.read()
+
 
 def _get_model(json_mode: bool = True):
     config = {"response_mime_type": "application/json"} if json_mode else {}
@@ -16,6 +19,7 @@ def _get_model(json_mode: bool = True):
         system_instruction=_load_skill_script(),
         generation_config=config,
     )
+
 
 async def generate_research_brief(topic: str, audience: str) -> dict:
     """
@@ -34,31 +38,23 @@ Chạy Bước 1 (Research Brief). Trả về JSON với cấu trúc:
 }}
 Mỗi phần phải đầy đủ, chuyên sâu, đúng hướng dẫn trong skill."""
 
-    response = model.generate_content(prompt)
-    return json.loads(response.text)
+    try:
+        response = await asyncio.to_thread(model.generate_content, prompt)
+        return json.loads(response.text)
+    except json.JSONDecodeError as e:
+        raise ValueError(f"Gemini trả về JSON không hợp lệ: {e}") from e
+    except Exception as e:
+        raise RuntimeError(f"Gemini API lỗi (research): {e}") from e
 
 
 async def generate_script_and_metadata(
     topic: str,
     audience: str,
-    research_brief: dict
+    research_brief: dict,
 ) -> dict:
     """
-    Returns dict:
-    {
-      "title": str,
-      "caption": str,
-      "hashtags": [str],
-      "hook_text": str,
-      "slides": [
-        {
-          "slide_number": int,
-          "slide_title": str,
-          "slide_bullets": [str],
-          "visual_prompt": str
-        }
-      ]
-    }
+    Returns dict with keys: title, caption, hashtags, hook_text, slides
+    slides is a list of dicts with: slide_number, slide_title, slide_bullets, visual_prompt
     """
     model = _get_model(json_mode=True)
 
@@ -96,5 +92,10 @@ Trả về JSON với cấu trúc:
 
 Tạo đúng số slide theo độ phức tạp (7-9 slide). Tuân thủ tất cả quy tắc trong skill."""
 
-    response = model.generate_content(prompt)
-    return json.loads(response.text)
+    try:
+        response = await asyncio.to_thread(model.generate_content, prompt)
+        return json.loads(response.text)
+    except json.JSONDecodeError as e:
+        raise ValueError(f"Gemini trả về JSON không hợp lệ: {e}") from e
+    except Exception as e:
+        raise RuntimeError(f"Gemini API lỗi (script): {e}") from e
