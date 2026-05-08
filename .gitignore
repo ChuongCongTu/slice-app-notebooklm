@@ -5,3 +5,11 @@ node_modules/
 dist/
 .venv/
 *.egg-info/
+.env.local
+.env.*.local
+venv/
+*.db
+*.sqlite3
+*.log
+logs/
+build/
